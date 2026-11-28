@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Xeno Guard Review</title>
+<style>
+:root{color-scheme:dark;--panel:#141210;--line:#38312a;--fg:#f2ede4;--mute:#a39b8e;--accent:#d9a45b}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#000;color:var(--fg);font:15px/1.45 system-ui,sans-serif;padding:20px 16px}
+.page{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1{margin:0;color:var(--accent);font:700 26px Georgia,serif}h2,h3{margin:12px 0 4px}p{margin:4px 0}.note{color:var(--mute);font-size:13px}
+.warn{border:1px solid var(--accent);background:#241a0e;border-radius:8px;padding:10px 12px;font-weight:600}
+button,input,select,textarea{font:inherit;color:var(--fg);background:#221e19;border:1px solid var(--line);border-radius:7px;padding:7px 11px}
+button{cursor:pointer;font-weight:600}button:disabled{opacity:.4}button[aria-pressed="true"]{background:var(--accent);color:#1a0f04}.danger{background:#a52f27}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.form{display:flex;flex-direction:column;gap:8px;max-width:560px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.scroll{overflow-x:auto;max-width:100%}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}th{color:var(--mute)}
+#msg{font-weight:600;color:#8fd6a0}#msg.bad{color:#ff9d94}
+.replay{display:grid;grid-template-columns:300px minmax(0,1fr);gap:14px;margin-top:10px;align-items:start}.replay>.scroll{max-height:460px;overflow:auto}
+@media(max-width:800px){.replay{grid-template-columns:minmax(0,1fr)}}
+#gboard{display:grid;grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);aspect-ratio:1;max-width:300px;border:6px solid #3a2010;border-radius:6px}
+#gboard i{display:block;min-width:0;min-height:0;overflow:hidden}#gboard i.l{background:#d9b479}#gboard i.d{background:#7a4a28}#gboard span{display:block;width:100%;height:100%}
+.pc{display:block;width:100%;height:100%;stroke-width:1.5;stroke-linejoin:round}.w .pc{fill:#fbeac4;stroke:#4a2a0e}.b .pc{fill:#2b1a0e;stroke:#d9ac72}.pc .cut{fill:none;stroke-width:2}.w .eye{fill:#4a2a0e;stroke:none}.b .eye{fill:#e6bf88;stroke:none}
+</style></head><body>
+<div class="page">
+<h1>🛡 XENO GUARD review</h1>
+<p class="warn">A flag is a request for a human to look. It is not proof of cheating. This system cannot ban or restrict anyone.</p>
+<p id="msg" role="status" hidden></p>
+<section id="login" class="card"><form id="form" class="form"><label for="email">Reviewer email</label><input id="email" type="email" autocomplete="username" required><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required><button>Sign in</button></form></section>
+<section id="main" hidden>
+  <div class="row"><button data-tab="flags">Flags</button><button data-tab="games">Players and games</button><button data-tab="data">Data</button><button id="analyzeall">Analyze new games</button><button id="signout">Sign out</button></div>
+  <div id="view" class="card"></div>
+</section>
+<p class="note">Analysis runs in your browser. Keep this tab open while it works. Rules and limitations are in the XENO GUARD guide. Engine: Stockfish 10 (stockfish.js 10.0.2, GPLv3, source: github.com/nmrugg/stockfish.js). Rules: chess.js (BSD). Opening data: Lichess chess-openings (CC0).</p>
+</div>
+<script src="guard-config.js"></script>
+<!--BUNDLE-->
+</body></html>
